@@ -1,2 +1,3 @@
 // DOMAIN-SUFFIX,ubuntu.com
 DOMAIN,archive.ubuntu.com
+DOMAIN-SUFFIX,cloud-images.ubuntu.com
