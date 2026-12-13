@@ -1,3 +1,8 @@
 // DOMAIN-SUFFIX,ubuntu.com
 DOMAIN,archive.ubuntu.com
+DOMAIN,cloud-images.ubuntu.com
+DOMAIN,images.lxd.canonical.com
 DOMAIN-SUFFIX,cloud-images.ubuntu.com
+DOMAIN-SUFFIX,download.docker.com
+DOMAIN-SUFFIX,registry.npmjs.org
+DOMAIN-SUFFIX,githubusercontent.com
